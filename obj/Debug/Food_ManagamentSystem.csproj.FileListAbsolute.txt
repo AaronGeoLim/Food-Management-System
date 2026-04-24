@@ -1,0 +1,9 @@
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\bin\Debug\Food_ManagamentSystem.exe.config
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\bin\Debug\Food_ManagamentSystem.exe
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\bin\Debug\Food_ManagamentSystem.pdb
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.csproj.AssemblyReference.cache
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.Properties.Resources.resources
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.csproj.GenerateResource.cache
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.csproj.CoreCompileInputs.cache
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.exe
+C:\Users\aaron\source\repos\Food_ManagamentSystem\Food_ManagamentSystem\obj\Debug\Food_ManagamentSystem.pdb
